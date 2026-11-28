@@ -103,3 +103,4 @@ If you want to learn more about creating good readme files then refer the follow
 3. Go to Settings → Configuration → Stack settings → Startup Command and enter:
     sh /home/site/wwwroot/dist/startup.sh
 4. Save, which restarts the app.
+5. follow all these steps.
