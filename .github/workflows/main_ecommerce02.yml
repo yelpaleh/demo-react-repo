@@ -52,4 +52,4 @@ jobs:
           app-name: 'ecommerce02'
           slot-name: 'Production'
           package: .
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_EFF3270E587A46F9AFF22C2514BA3029 }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_790D414E0F3A46129841688735A41EEF }}
